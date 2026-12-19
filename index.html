@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faran Ashiq Mehmood | Software Engineer</title>
+<meta name="description" content="Final-year Software Engineering student (UCP, Lahore) building software, automation and AI-powered tools. Open to remote roles.">
+<script>
+(function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');
+var t=null;try{t=localStorage.getItem('theme')}catch(e){}
+if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?'light':'dark'}
+d.setAttribute('data-theme',t);})();
+</script>
+<link rel="stylesheet" href="css/style.css">
+<noscript><style>.js .reveal{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+<div id="glow" aria-hidden="true"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Home"><span>&gt;</span> faran<span>_</span>dev</a>
+    <nav aria-label="Primary">
+      <ul class="links" id="links">
+        <li><a href="#about">about</a></li>
+        <li><a href="#projects">projects</a></li>
+        <li><a href="#skills">skills</a></li>
+        <li><a href="#experience">experience</a></li>
+        <li><a href="#contact">contact</a></li>
+      </ul>
+    </nav>
+    <button class="icon-btn hide-sm" id="palette-btn" type="button" aria-label="Open command palette">Jump <span class="kbd">Ctrl K</span></button>
+    <button class="icon-btn" id="theme-btn" type="button" aria-label="Toggle light and dark theme"><span id="theme-ico" aria-hidden="true">☾</span></button>
+    <button class="icon-btn menu-btn" id="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="links">☰</button>
+  </div>
+</header>
+
+<main id="main">
+<div class="hero" id="top">
+  <div class="mesh" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span> Open to remote roles &amp; internships</span>
+    <h1>Hi, I'm <span class="grad">Faran Ashiq Mehmood</span>.</h1>
+    <p class="role" aria-label="Software Engineer, Automation, AI"><span class="prompt" aria-hidden="true">$ </span><span id="typed">Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lead">Final-year Software Engineering student at UCP, Lahore. I build web apps and tools, and I'm focused on software automation and applied AI.</p>
+    <div class="cta">
+      <a class="btn primary magnet" href="#contact">Get in touch →</a>
+      <a class="btn magnet" href="#projects">See my work</a>
+    </div>
+  </div>
+</div>
+
+<section id="about">
+  <div class="wrap about">
+    <div class="reveal">
+      <p class="sec-label">// about</p>
+      <h2>Clean design, then clever automation.</h2>
+      <p>I'm completing a BS in Software Engineering (2023–2027, CGPA 3.55) at the University of Central Punjab. I like clean object-oriented design, SOLID principles and design patterns, and I'm now applying them to backend work with Spring Boot and to automation and AI-driven workflows.</p>
+    </div>
+    <div class="term reveal" style="--d:.12s" role="img" aria-label="Terminal card summarising my profile">
+      <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
+<pre><span class="c"># whoami</span>
+<span class="k">name</span>:      <span class="v">"Faran Ashiq Mehmood"</span>
+<span class="k">degree</span>:    <span class="v">"BS Software Engineering"</span>
+<span class="k">school</span>:    <span class="v">"UCP, Lahore"</span>
+<span class="k">cgpa</span>:      <span class="v">3.55</span>
+<span class="k">graduates</span>: <span class="v">2027</span>
+<span class="k">learning</span>:  <span class="v">["Spring Boot", "Make"]</span>
+<span class="k">looking_for</span>: <span class="v">"remote roles"</span></pre>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <p class="sec-label reveal">// projects</p>
+    <h2 class="reveal">Things I've built.</h2>
+    <div class="chips reveal" role="group" aria-label="Filter projects by technology" id="chips">
+      <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
+      <button class="chip" type="button" data-filter="react" aria-pressed="false">React</button>
+      <button class="chip" type="button" data-filter="java" aria-pressed="false">Java</button>
+      <button class="chip" type="button" data-filter="cpp" aria-pressed="false">C++</button>
+      <button class="chip" type="button" data-filter="design" aria-pressed="false">Design</button>
+    </div>
+    <!-- TODO: replace # with real repo/demo links -->
+    <div class="cards" id="cards">
+      <button class="card reveal" type="button" data-tags="react" data-title="Food Delivery Website">
+        <span class="num">01</span><h3>Food Delivery Website</h3>
+        <p>Responsive food-ordering web app inspired by a commercial delivery platform.</p>
+        <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span></div>
+        <span class="more">View details →</span>
+        <div class="detail"><dl>
+          <dt>Problem</dt><dd>Recreate the browse-and-order experience of a commercial food-delivery service as a responsive web app.</dd>
+          <dt>Stack</dt><dd>React, JavaScript, CSS</dd>
+          <dt>Links</dt><dd><a href="#">Code</a> · <a href="#">Live demo</a></dd></dl></div>
+      </button>
+      <button class="card reveal" type="button" data-tags="java" data-title="Smart Home Controller" style="--d:.08s">
+        <span class="num">02</span><h3>Smart Home Controller</h3>
+        <p>GUI application to control lights, thermostats and cameras.</p>
+        <div class="tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Design patterns</span></div>
+        <span class="more">View details →</span>
+        <div class="detail"><dl>
+          <dt>Problem</dt><dd>Give one graphical interface control over different kinds of devices, such as lights, thermostats and cameras.</dd>
+          <dt>Stack</dt><dd>Java, object-oriented design, design patterns</dd>
+          <dt>Links</dt><dd><a href="#">Code</a></dd></dl></div>
+      </button>
+      <button class="card reveal" type="button" data-tags="design" data-title="Unified DevOps Tool" style="--d:.16s">
+        <span class="num">03</span><h3>Unified DevOps Tool</h3>
+        <p>Concept platform that brings Teams, Jira and GitHub together to streamline DevOps workflows.</p>
+        <div class="tags"><span class="tag">UML</span><span class="tag">System design</span><span class="tag">Integrations</span></div>
+        <span class="more">View details →</span>
+        <div class="detail"><dl>
+          <dt>Problem</dt><dd>Teams, Jira and GitHub live in separate tools; this concept explores one platform that streamlines the DevOps workflow across them.</dd>
+          <dt>Stack</dt><dd>UML modelling, system design (conceptual project)</dd>
+          <dt>Links</dt><dd><a href="#">Design docs</a></dd></dl></div>
+      </button>
+      <button class="card reveal" type="button" data-tags="cpp" data-title="Tetris Game" style="--d:.24s">
+        <span class="num">04</span><h3>Tetris Game</h3>
+        <p>Console Tetris covering control flow, arrays and input handling.</p>
+        <div class="tags"><span class="tag">C++</span></div>
+        <span class="more">View details →</span>
+        <div class="detail"><dl>
+          <dt>Problem</dt><dd>Practise control flow, arrays and user-input handling by building a complete game.</dd>
+          <dt>Stack</dt><dd>C++</dd>
+          <dt>Links</dt><dd><a href="#">Code</a></dd></dl></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <p class="sec-label reveal">// skills</p>
+    <h2 class="reveal">Tools I work with.</h2>
+    <div class="skill-group reveal"><h3>Languages</h3><ul class="skill-chips"><li>C</li><li>C++</li><li>Java</li><li>JavaScript</li><li>Python</li><li>HTML</li><li>CSS</li></ul></div>
+    <div class="skill-group reveal"><h3>Tools &amp; technologies</h3><ul class="skill-chips"><li>MERN</li><li>React</li><li>React Native</li><li>Git</li><li>Figma</li><li>StarUML</li><li>IntelliJ IDEA</li><li>MySQL</li><li>MongoDB</li><li>Apache</li></ul></div>
+    <div class="skill-group reveal"><h3>Concepts</h3><ul class="skill-chips"><li>OOP</li><li>SOLID</li><li>Creational patterns</li><li>Behavioural patterns</li><li>UML modelling</li><li>Agile</li></ul></div>
+    <div class="skill-group reveal"><h3>Learning now</h3><ul class="skill-chips"><li>Spring Boot</li><li>Make</li></ul></div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <p class="sec-label reveal">// experience &amp; education</p>
+    <h2 class="reveal">Where I've learned.</h2>
+    <ol class="timeline">
+      <li class="tl reveal"><time>Oct 2025 – Jan 2026</time><h3>Teaching Assistant · University of Central Punjab</h3><p>Helped students learn core Java and problem-solving techniques.</p></li>
+      <li class="tl reveal" style="--d:.1s"><time>2023 – 2027</time><h3>BS Software Engineering · University of Central Punjab</h3><p>CGPA 3.55</p></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-box reveal">
+      <p class="sec-label">// contact</p>
+      <h2>Let's build something.</h2>
+      <p>I'm looking for remote software, automation or AI engineering roles. The fastest way to reach me is email.</p>
+      <div class="cta">
+        <a class="btn primary magnet" href="mailto:faranashiqmehmood@gmail.com">Email me</a>
+        <button class="btn" type="button" id="copy-mail">Copy address</button>
+        <a class="btn" href="https://github.com/furyken">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/faran-mehmood-5175203b0/">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap">© 2026 Faran Ashiq Mehmood · Lahore, Pakistan</div></footer>
+
+<!-- project modal -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true">
+  <div class="dialog">
+    <div class="row"><h3 id="modal-title"></h3><button class="icon-btn" type="button" id="modal-close" aria-label="Close project details">✕</button></div>
+    <div id="modal-body"></div>
+  </div>
+</div>
+
+<!-- command palette -->
+<div class="modal palette" id="palette" role="dialog" aria-modal="true" aria-label="Command palette" aria-hidden="true">
+  <div class="pal">
+    <input id="pal-input" type="text" placeholder="Jump to…  (type, ↑ ↓, Enter)" aria-label="Search commands" autocomplete="off">
+    <ul id="pal-list" role="listbox"></ul>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="js/main.js"></script>
+</body>
+</html>
