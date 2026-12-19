@@ -80,6 +80,7 @@ d.setAttribute('data-theme',t);})();
     <div class="chips reveal" role="group" aria-label="Filter projects by technology" id="chips">
       <button class="chip" type="button" data-filter="all" aria-pressed="true">All</button>
       <button class="chip" type="button" data-filter="python" aria-pressed="false">Python</button>
+      <button class="chip" type="button" data-filter="automation" aria-pressed="false">Automation</button>
       <button class="chip" type="button" data-filter="react" aria-pressed="false">React</button>
       <button class="chip" type="button" data-filter="java" aria-pressed="false">Java</button>
       <button class="chip" type="button" data-filter="cpp" aria-pressed="false">C++</button>
@@ -98,8 +99,19 @@ d.setAttribute('data-theme',t);})();
           <dt>Stack</dt><dd>Python, FastAPI, scikit-learn, Anthropic SDK (optional), pytest, GitHub Actions</dd>
           <dt>Links</dt><dd><a href="https://github.com/furyken/rag-chatbot" target="_blank" rel="noopener">Code</a></dd></dl></div>
       </button>
-      <button class="card reveal" type="button" data-tags="react" data-title="Food Delivery Website" style="--d:.08s">
-        <span class="num">02</span><h3>Food Delivery Website</h3>
+      <button class="card reveal" type="button" data-tags="python automation" data-title="Remote Job Radar" style="--d:.08s">
+        <span class="num">02</span><h3>Remote Job Radar</h3>
+        <p>Automation tool that fetches public remote-job feeds, scores listings against my skills and writes a digest of only the new, relevant ones.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">SQLite</span><span class="tag">Automation</span><span class="tag">pytest</span></div>
+        <span class="more">View details →</span>
+        <div class="detail"><dl>
+          <dt>Problem</dt><dd>Checking job boards by hand is slow and repetitive. This tool makes one request per source, scores each listing with transparent rules (and shows why), drops region-restricted jobs, remembers what it has shown, and writes a Markdown digest with links back to the original listings.</dd>
+          <dt>Evidence</dt><dd>15 automated tests with mocked HTTP, plus CI on GitHub Actions. A real run fetched 112 listings and surfaced 1 match with default settings, so thresholds need tuning. Scoring is keyword-based, not semantic.</dd>
+          <dt>Design choices</dt><dd>Python standard library only. A built-in rate guard respects the APIs' request limits, and the digests are not published because the sources' terms forbid redistribution.</dd>
+          <dt>Links</dt><dd><a href="https://github.com/furyken/job-radar" target="_blank" rel="noopener">Code</a></dd></dl></div>
+      </button>
+      <button class="card reveal" type="button" data-tags="react" data-title="Food Delivery Website" style="--d:.16s">
+        <span class="num">03</span><h3>Food Delivery Website</h3>
         <p>Responsive food-ordering web app inspired by a commercial delivery platform.</p>
         <div class="tags"><span class="tag">React</span><span class="tag">JavaScript</span><span class="tag">CSS</span></div>
         <span class="more">View details →</span>
@@ -109,7 +121,7 @@ d.setAttribute('data-theme',t);})();
           <dt>Links</dt><dd><a href="#">Code</a> · <a href="#">Live demo</a></dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="java" data-title="Smart Home Controller" style="--d:.08s">
-        <span class="num">03</span><h3>Smart Home Controller</h3>
+        <span class="num">04</span><h3>Smart Home Controller</h3>
         <p>GUI application to control lights, thermostats and cameras.</p>
         <div class="tags"><span class="tag">Java</span><span class="tag">OOP</span><span class="tag">Design patterns</span></div>
         <span class="more">View details →</span>
@@ -119,7 +131,7 @@ d.setAttribute('data-theme',t);})();
           <dt>Links</dt><dd><a href="https://github.com/furyken/SmartHomeController" target="_blank" rel="noopener">Code</a></dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="design" data-title="Unified DevOps Tool" style="--d:.16s">
-        <span class="num">04</span><h3>Unified DevOps Tool</h3>
+        <span class="num">05</span><h3>Unified DevOps Tool</h3>
         <p>Concept platform that brings Teams, Jira and GitHub together to streamline DevOps workflows.</p>
         <div class="tags"><span class="tag">UML</span><span class="tag">System design</span><span class="tag">Integrations</span></div>
         <span class="more">View details →</span>
@@ -129,7 +141,7 @@ d.setAttribute('data-theme',t);})();
           <dt>Links</dt><dd><a href="#">Design docs</a></dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="cpp" data-title="Tetris Game" style="--d:.24s">
-        <span class="num">05</span><h3>Tetris Game</h3>
+        <span class="num">06</span><h3>Tetris Game</h3>
         <p>Console Tetris covering control flow, arrays and input handling.</p>
         <div class="tags"><span class="tag">C++</span></div>
         <span class="more">View details →</span>
