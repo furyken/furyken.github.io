@@ -36,7 +36,7 @@
 
   /* typed role rotator */
   var typed = $('#typed');
-  var roles = ['Software Engineer', 'Automation', 'AI'];
+  var roles = ['Software Engineer', 'Full-Stack Developer', 'Testing & Docs', 'Applied AI'];
   if (!reduce) {
     var ri = 0, ci = roles[0].length, del = true, hold = 0;
     (function tick() {
