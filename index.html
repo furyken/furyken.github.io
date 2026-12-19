@@ -4,16 +4,16 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faran Ashiq Mehmood | Software Engineer</title>
-<meta name="description" content="Full-stack and software engineer (final-year BSSE, UCP Lahore) who builds, tests and documents real features: React, Node.js, Python, Java, APIs and RAG projects. Open to remote roles.">
+<meta name="description" content="Final-year Software Engineering student (UCP, Lahore) building software, automation and AI-powered tools. Open to remote roles.">
 <link rel="canonical" href="https://furyken.github.io/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Faran Ashiq Mehmood | Full-Stack &amp; Software Engineer">
-<meta property="og:description" content="Build it, test it, document it. React, Node.js, Python, Java, APIs and RAG projects. Open to remote roles.">
+<meta property="og:title" content="Faran Ashiq Mehmood | Software Engineer">
+<meta property="og:description" content="Final-year Software Engineering student building software, automation and AI-powered tools. Open to remote roles.">
 <meta property="og:url" content="https://furyken.github.io/">
 <meta property="og:image" content="https://furyken.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Faran Ashiq Mehmood, Full-Stack and Software Engineer">
+<meta property="og:image:alt" content="Faran Ashiq Mehmood, Software Engineer focused on automation and AI">
 <meta name="twitter:card" content="summary_large_image">
 <script>
 (function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');
@@ -22,12 +22,15 @@ if(!t){t=window.matchMedia&&matchMedia('(prefers-color-scheme: light)').matches?
 d.setAttribute('data-theme',t);})();
 </script>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/motion.css">
 <noscript><style>.js .reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <div id="progress" aria-hidden="true"></div>
 <div id="glow" aria-hidden="true"></div>
+<div id="loader" aria-hidden="true"><div class="ld-in"><div class="ld-top"><span>faran_dev</span><span>Loading portfolio</span></div><div class="ld-num">000</div></div><div class="ld-bar"></div></div>
+<div id="cur" aria-hidden="true"><span></span></div>
 
 <header class="nav">
   <div class="wrap">
@@ -49,26 +52,48 @@ d.setAttribute('data-theme',t);})();
 
 <main id="main">
 <div class="hero" id="top">
-  <div class="mesh" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div>
+  <div class="mesh" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div><canvas id="net" aria-hidden="true"></canvas>
   <div class="wrap">
-    <span class="eyebrow"><span class="dot"></span> Open to remote software, QA &amp; junior AI roles</span>
+    <span class="eyebrow"><span class="dot"></span> Open to remote roles &amp; internships</span>
     <h1>Hi, I'm <span class="grad">Faran Ashiq Mehmood</span>.</h1>
-    <p class="role" aria-label="Software Engineer, Full-Stack Developer, Testing and Documentation, Applied AI"><span class="prompt" aria-hidden="true">$ </span><span id="typed">Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
-    <p class="lead">Final-year Software Engineering student at UCP, Lahore. I like owning the whole job: building a feature, testing it, and documenting it so other people can use it.</p>
+    <p class="role" aria-label="Software Engineer, Automation, AI"><span class="prompt" aria-hidden="true">$ </span><span id="typed">Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
+    <p class="lead">Final-year Software Engineering student at UCP, Lahore. I build web apps and tools, and I'm focused on software automation and applied AI.</p>
     <div class="cta">
       <a class="btn primary magnet" href="#contact">Get in touch →</a>
       <a class="btn magnet" href="#projects">See my work</a>
     </div>
   </div>
+  <a class="scroll-cue" href="#about" aria-label="Scroll to About"><span>scroll</span><i></i></a>
 </div>
+
+<div class="marquee" aria-hidden="true">
+  <div class="mq-row"><div class="mq-track">
+    <div class="mq-group"><span class="f">Software Engineer</span><b>✦</b><span>Automation</span><b>✦</b><span class="a">Applied AI</span><b>✦</b><span>Clean Design</span><b>✦</b></div>
+    <div class="mq-group"><span class="f">Software Engineer</span><b>✦</b><span>Automation</span><b>✦</b><span class="a">Applied AI</span><b>✦</b><span>Clean Design</span><b>✦</b></div>
+  </div></div>
+  <div class="mq-row sm"><div class="mq-track">
+    <div class="mq-group"><span class="f">Python</span><b>✦</b><span>FastAPI</span><b>✦</b><span class="a">RAG</span><b>✦</b><span>React</span><b>✦</b><span class="f">Node.js</span><b>✦</b><span>Java</span><b>✦</b><span class="a">CI/CD</span><b>✦</b></div>
+    <div class="mq-group"><span class="f">Python</span><b>✦</b><span>FastAPI</span><b>✦</b><span class="a">RAG</span><b>✦</b><span>React</span><b>✦</b><span class="f">Node.js</span><b>✦</b><span>Java</span><b>✦</b><span class="a">CI/CD</span><b>✦</b></div>
+  </div></div>
+</div>
+
+<section class="numbers" aria-label="At a glance">
+  <div class="wrap">
+    <ul class="stats">
+      <li class="stat"><strong><span data-count="3.55" data-dec="2">3.55</span></strong><span>CGPA, BSSE</span></li>
+      <li class="stat"><strong><span data-count="23" data-plain>23</span></strong><span>Automated tests</span></li>
+      <li class="stat"><strong><span data-count="2" data-plain>2</span></strong><span>Projects with CI</span></li>
+      <li class="stat"><strong><span data-count="2027" data-plain>2027</span></strong><span>Graduating</span></li>
+    </ul>
+  </div>
+</section>
 
 <section id="about">
   <div class="wrap about">
     <div class="reveal">
       <p class="sec-label">// about</p>
-      <h2>Build it, test it, document it.</h2>
-      <p>I'm completing a BS in Software Engineering (2023–2027, CGPA 3.55) at the University of Central Punjab. I work across the stack (React, Node.js, Python, Java), write automated tests and CI for what I build, and document it so others can use it.</p>
-      <p>My coursework covers software design and architecture, requirements, databases, operating systems, networks and machine learning. Recent projects: a RAG chatbot, a remote-job digest tool and this site.</p>
+      <h2>Clean design, then clever automation.</h2>
+      <p>I'm completing a BS in Software Engineering (2023–2027, CGPA 3.55) at the University of Central Punjab. I like clean object-oriented design, SOLID principles and design patterns, and I'm now applying them to backend work with Spring Boot and to automation and AI-driven workflows.</p>
     </div>
     <div class="term reveal" style="--d:.12s" role="img" aria-label="Terminal card summarising my profile">
       <div class="term-bar" aria-hidden="true"><i></i><i></i><i></i></div>
@@ -78,8 +103,6 @@ d.setAttribute('data-theme',t);})();
 <span class="k">school</span>:    <span class="v">"UCP, Lahore"</span>
 <span class="k">cgpa</span>:      <span class="v">3.55</span>
 <span class="k">graduates</span>: <span class="v">2027</span>
-<span class="k">stack</span>:     <span class="v">["React", "Node.js", "Python", "Java"]</span>
-<span class="k">also</span>:      <span class="v">["testing", "docs", "APIs", "RAG"]</span>
 <span class="k">learning</span>:  <span class="v">["Spring Boot", "Make"]</span>
 <span class="k">looking_for</span>: <span class="v">"remote roles"</span></pre>
     </div>
@@ -171,11 +194,11 @@ d.setAttribute('data-theme',t);})();
     <p class="sec-label reveal">// skills</p>
     <h2 class="reveal">What I work with.</h2>
     <div class="skill-group reveal"><h3>Languages</h3><ul class="skill-chips"><li>Python</li><li>Java</li><li>C++</li><li>C</li><li>JavaScript</li><li>HTML5</li><li>CSS3</li></ul></div>
+    <div class="skill-group reveal"><h3>Automation &amp; AI</h3><ul class="skill-chips"><li>Automation scripting</li><li>Test automation</li><li>CI with GitHub Actions</li><li>RAG</li><li>TF-IDF retrieval</li><li>scikit-learn</li><li>Machine learning</li></ul></div>
     <div class="skill-group reveal"><h3>Web &amp; APIs</h3><ul class="skill-chips"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB (MERN)</li><li>FastAPI</li><li>REST APIs</li><li>Responsive design</li><li>Accessibility</li></ul></div>
     <div class="skill-group reveal"><h3>Databases</h3><ul class="skill-chips"><li>SQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li></ul></div>
-    <div class="skill-group reveal"><h3>Testing &amp; quality</h3><ul class="skill-chips"><li>Unit testing</li><li>pytest</li><li>Test automation</li><li>GitHub Actions (CI)</li><li>Code review</li><li>Refactoring</li></ul></div>
-    <div class="skill-group reveal"><h3>Design &amp; documentation</h3><ul class="skill-chips"><li>Technical writing</li><li>Requirements engineering</li><li>UML (StarUML)</li><li>SOLID</li><li>Design patterns</li><li>Software architecture</li><li>Agile &amp; Scrum</li></ul></div>
-    <div class="skill-group reveal"><h3>AI &amp; automation</h3><ul class="skill-chips"><li>RAG</li><li>TF-IDF retrieval</li><li>scikit-learn</li><li>Machine learning</li><li>Automation scripting</li></ul></div>
+    <div class="skill-group reveal"><h3>Quality</h3><ul class="skill-chips"><li>Unit testing</li><li>pytest</li><li>Refactoring</li></ul></div>
+    <div class="skill-group reveal"><h3>Design &amp; concepts</h3><ul class="skill-chips"><li>Requirements engineering</li><li>UML (StarUML)</li><li>SOLID</li><li>Design patterns</li><li>Software architecture</li><li>Agile &amp; Scrum</li></ul></div>
     <div class="skill-group reveal"><h3>Tools</h3><ul class="skill-chips"><li>Git &amp; GitHub</li><li>Figma</li><li>IntelliJ IDEA</li><li>StarUML</li></ul></div>
     <div class="skill-group reveal"><h3>Learning now</h3><ul class="skill-chips"><li>Spring Boot</li><li>Make</li></ul></div>
   </div>
@@ -197,7 +220,7 @@ d.setAttribute('data-theme',t);})();
     <div class="contact-box reveal">
       <p class="sec-label">// contact</p>
       <h2>Let's build something.</h2>
-      <p>I'm looking for remote software engineering, QA/testing or junior AI-engineering roles. The fastest way to reach me is email.</p>
+      <p>I'm looking for remote software, automation or AI engineering roles. The fastest way to reach me is email.</p>
       <div class="cta">
         <a class="btn primary magnet" href="mailto:faranashiqmehmood@gmail.com">Email me</a>
         <button class="btn" type="button" id="copy-mail">Copy address</button>
@@ -229,5 +252,7 @@ d.setAttribute('data-theme',t);})();
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script src="js/main.js"></script>
+<script src="js/motion.js"></script>
+<script>setTimeout(function(){document.documentElement.classList.add('ready');var l=document.getElementById('loader');if(l)l.classList.add('gone');document.documentElement.classList.remove('is-loading')},6000)</script>
 </body>
 </html>
