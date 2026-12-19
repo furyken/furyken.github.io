@@ -5,6 +5,16 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Faran Ashiq Mehmood | Software Engineer</title>
 <meta name="description" content="Full-stack and software engineer (final-year BSSE, UCP Lahore) who builds, tests and documents real features: React, Node.js, Python, Java, APIs and RAG projects. Open to remote roles.">
+<link rel="canonical" href="https://furyken.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Faran Ashiq Mehmood | Full-Stack &amp; Software Engineer">
+<meta property="og:description" content="Build it, test it, document it. React, Node.js, Python, Java, APIs and RAG projects. Open to remote roles.">
+<meta property="og:url" content="https://furyken.github.io/">
+<meta property="og:image" content="https://furyken.github.io/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Faran Ashiq Mehmood, Full-Stack and Software Engineer">
+<meta name="twitter:card" content="summary_large_image">
 <script>
 (function(){var d=document.documentElement;d.classList.remove('no-js');d.classList.add('js');
 var t=null;try{t=localStorage.getItem('theme')}catch(e){}
@@ -41,7 +51,7 @@ d.setAttribute('data-theme',t);})();
 <div class="hero" id="top">
   <div class="mesh" aria-hidden="true"></div><div class="grid-bg" aria-hidden="true"></div>
   <div class="wrap">
-    <span class="eyebrow"><span class="dot"></span> Open to remote roles &amp; internships</span>
+    <span class="eyebrow"><span class="dot"></span> Open to remote software, QA &amp; junior AI roles</span>
     <h1>Hi, I'm <span class="grad">Faran Ashiq Mehmood</span>.</h1>
     <p class="role" aria-label="Software Engineer, Full-Stack Developer, Testing and Documentation, Applied AI"><span class="prompt" aria-hidden="true">$ </span><span id="typed">Software Engineer</span><span class="caret" aria-hidden="true"></span></p>
     <p class="lead">Final-year Software Engineering student at UCP, Lahore. I like owning the whole job: building a feature, testing it, and documenting it so other people can use it.</p>
@@ -89,7 +99,6 @@ d.setAttribute('data-theme',t);})();
       <button class="chip" type="button" data-filter="cpp" aria-pressed="false">C++</button>
       <button class="chip" type="button" data-filter="design" aria-pressed="false">Design</button>
     </div>
-    <!-- TODO: replace # with real repo/demo links -->
     <div class="cards" id="cards">
       <button class="card reveal" type="button" data-tags="python" data-title="RAG Chatbot">
         <span class="num">01</span><h3>RAG Chatbot</h3>
@@ -100,7 +109,7 @@ d.setAttribute('data-theme',t);})();
           <dt>Problem</dt><dd>Answer questions from a set of documents with traceable sources instead of guessing. Retrieval uses TF-IDF with word n-grams; an optional Claude step writes the answer from the retrieved passages, and the app falls back to the best passage if the model is unavailable.</dd>
           <dt>Evidence</dt><dd>8 automated tests and CI on GitHub Actions. A 22-question retrieval check scores 100% hit@3, but it is a small self-written benchmark. The Claude answer path is not yet scored.</dd>
           <dt>Stack</dt><dd>Python, FastAPI, scikit-learn, Anthropic SDK (optional), pytest, GitHub Actions</dd>
-          <dt>Links</dt><dd><a href="https://github.com/furyken/rag-chatbot" target="_blank" rel="noopener">Code</a></dd></dl></div>
+          <dt>Links</dt><dd><a href="https://github.com/furyken/rag-chatbot" target="_blank" rel="noopener">Code</a> · <a href="https://github.com/furyken/rag-chatbot/actions" target="_blank" rel="noopener">CI runs (passing)</a></dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="python automation" data-title="Remote Job Radar" style="--d:.08s">
         <span class="num">02</span><h3>Remote Job Radar</h3>
@@ -111,7 +120,7 @@ d.setAttribute('data-theme',t);})();
           <dt>Problem</dt><dd>Checking job boards by hand is slow and repetitive. This tool makes one request per source, scores each listing with transparent rules (and shows why), drops region-restricted jobs, remembers what it has shown, and writes a Markdown digest with links back to the original listings.</dd>
           <dt>Evidence</dt><dd>15 automated tests with mocked HTTP, plus CI on GitHub Actions. A real run fetched 112 listings and surfaced 1 match with default settings, so thresholds need tuning. Scoring is keyword-based, not semantic.</dd>
           <dt>Design choices</dt><dd>Python standard library only. A built-in rate guard respects the APIs' request limits, and the digests are not published because the sources' terms forbid redistribution.</dd>
-          <dt>Links</dt><dd><a href="https://github.com/furyken/job-radar" target="_blank" rel="noopener">Code</a></dd></dl></div>
+          <dt>Links</dt><dd><a href="https://github.com/furyken/job-radar" target="_blank" rel="noopener">Code</a> · <a href="https://github.com/furyken/job-radar/actions" target="_blank" rel="noopener">CI runs (passing)</a></dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="react" data-title="Food Delivery Website" style="--d:.16s">
         <span class="num">03</span><h3>Food Delivery Website</h3>
@@ -121,7 +130,7 @@ d.setAttribute('data-theme',t);})();
         <div class="detail"><dl>
           <dt>Problem</dt><dd>Recreate the browse-and-order experience of a commercial food-delivery service as a responsive web app.</dd>
           <dt>Stack</dt><dd>React, JavaScript, CSS</dd>
-          <dt>Links</dt><dd><a href="#">Code</a> · <a href="#">Live demo</a></dd></dl></div>
+          <dt>Links</dt><dd>Code and live demo coming soon.</dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="java" data-title="Smart Home Controller" style="--d:.08s">
         <span class="num">04</span><h3>Smart Home Controller</h3>
@@ -141,7 +150,7 @@ d.setAttribute('data-theme',t);})();
         <div class="detail"><dl>
           <dt>Problem</dt><dd>Teams, Jira and GitHub live in separate tools; this concept explores one platform that streamlines the DevOps workflow across them.</dd>
           <dt>Stack</dt><dd>UML modelling, system design (conceptual project)</dd>
-          <dt>Links</dt><dd><a href="#">Design docs</a></dd></dl></div>
+          <dt>Links</dt><dd>Design documents coming soon.</dd></dl></div>
       </button>
       <button class="card reveal" type="button" data-tags="cpp" data-title="Tetris Game" style="--d:.24s">
         <span class="num">06</span><h3>Tetris Game</h3>
@@ -151,7 +160,7 @@ d.setAttribute('data-theme',t);})();
         <div class="detail"><dl>
           <dt>Problem</dt><dd>Practise control flow, arrays and user-input handling by building a complete game.</dd>
           <dt>Stack</dt><dd>C++</dd>
-          <dt>Links</dt><dd><a href="#">Code</a></dd></dl></div>
+          <dt>Links</dt><dd>Code coming soon.</dd></dl></div>
       </button>
     </div>
   </div>
